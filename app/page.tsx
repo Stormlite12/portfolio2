@@ -3,6 +3,7 @@ import Herosection from "./components/Herosection"
 import ServiceSection from "./components/ServicesSection"
 import Skills from "./components/Skills"
 import Aboutme from "./components/Aboutme"
+import Projects from "./components/Works"
 import RevealAnimation from "./components/AnimationWrapper"
 
 export default function Home() {
@@ -18,13 +19,9 @@ export default function Home() {
 
       <RevealAnimation delay={0.4}>
         <ServiceSection/>
-      </RevealAnimation>
 
-      <RevealAnimation delay={0.6}>
         <Skills/>
-      </RevealAnimation>
-
-      <RevealAnimation delay={0.8}>
+        <Projects/>
         <Aboutme/>
       </RevealAnimation>
     </>

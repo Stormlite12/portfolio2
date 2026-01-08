@@ -25,10 +25,6 @@ export default function Services() {
     },
   ]
 
-  const titleHeight = 100
-  const totalCards = services.length
-  const initialOffset = 100 // Starting position for first card
-
   return (
     <section className="relative bg-[#0a0a0a] text-white">
       {/* Header Section */}
@@ -51,25 +47,13 @@ export default function Services() {
 
       <div className="relative">
         {services.map((service, index) => {
-          // Calculate the sticky top position - starts at initialOffset, then each card adds titleHeight
-          const stickyTop = initialOffset + (index * titleHeight)
-
           return (
             <div
               key={index}
-              style={{
-                position: "sticky",
-                top: stickyTop,
-                zIndex: index + 1,
-                // All cards get the same margin-bottom for consistent behavior
-                marginBottom: titleHeight,
-                // Add minimum height to first card to prevent overlap
-                minHeight: index === 0 ? "72vh" : "auto",
-              }}
               className="border-t border-gray-800 bg-[#0a0a0a]"
             >
               {/* Title Section */}
-              <div style={{ height: titleHeight }} className="flex items-center px-6 md:px-16">
+              <div className="flex items-center px-6 py-8 md:px-16 md:py-12">
                 <div className="flex w-full flex-col gap-2 md:grid md:grid-cols-12 md:items-center md:gap-x-8">
                   <span className="text-lg font-semibold text-gray-500 md:col-span-2 md:text-xl">
                     ({service.number})

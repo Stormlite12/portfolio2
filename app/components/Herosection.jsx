@@ -25,7 +25,7 @@ export default function Hero() {
         nameSplit = new SplitText(nameTextRef.current, { type: "chars" });
         
         nameAnimation = gsap.from(nameSplit.chars, {
-          x: 100,
+          x: 30,
           opacity: 0,
           duration: 1.2,
           ease: "power4",
@@ -42,17 +42,17 @@ export default function Hero() {
         
         animation = gsap.from(split.lines, {
           rotationX: -100,
-          transformOrigin: "50% 50% -160px",
+          transformOrigin: "50% 50% -180px",
           opacity: 0,
           duration: 1.2,
           ease: "power3",
           stagger: 0.35,
-          delay: 1.5
+          delay: 1.2
         });
       }
 
       // Calculate when the paragraph animation finishes
-      const paragraphAnimationDuration = 1.5 + (1.2 + (split?.lines?.length || 0) * 0.35);
+      const paragraphAnimationDuration = 0.8 + (1.2 + (split?.lines?.length || 0) * 0.35);
 
       if (buttonContainerRef.current) {
         // Animate button container to visible
@@ -91,7 +91,7 @@ export default function Hero() {
          <div className="hidden md:block text-center">
            <span 
              ref={nameTextRef}
-             className="font-bold tracking-tight text-[175px]"
+             className="font-bold tracking-tight text-[170px]"
              style={{ fontFamily: "Inter, system-ui, sans-serif" }}
            >
              SIDDARTHA DATTA
